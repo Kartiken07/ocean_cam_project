@@ -1,0 +1,9 @@
+{
+  "classifications": [
+    {
+      "case_id": "cross-001",
+      "category": "retrieval_miss",
+      "reason": "Expected source document was not present in the agent answer"
+    }
+  ]
+}

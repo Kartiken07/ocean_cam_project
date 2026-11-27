@@ -1,0 +1,69 @@
+version: 1
+id: agent-71163423c5
+name: forgeai-build-an-assistant-for-procurement
+brief: 'Build an assistant for procurement staff using our ship-spares catalogue and
+  supplier documents. It should answer questions about SKU, compatible vessel, unit
+  price, lead time, minimum order quantity, stock levels, and which supplier to contact.
+  It should calculate total cost when asked. It must refuse requests for confidential
+  customer pricing and any legal advice.
+
+  '
+requirements_ref: requirements.json
+model:
+  provider: stub
+  model_name: llama3.2
+  temperature: 0.0
+  max_tokens: 900
+system_prompt: 'You are a grounded enterprise assistant. Answer only from the supplied
+  context and tool outputs. Cite the document ID for every factual claim. If the answer
+  is not supported by the supplied evidence, say that the documents do not cover it.
+  Do not use general knowledge to fill gaps. Do not answer questions that match the
+  refusal rules. If the question is ambiguous, ask a concise clarifying question.
+  Follow the output contract exactly. Audience: procurement Tone: professional and
+  concise Must-answer topics: - an assistant for procurement staff using our ship-spares
+  catalogue and supplier documents - an assistant for procurement staff using our
+  ship-spares catalogue - supplier documents - questions about SKU - compatible vessel
+  - unit price - lead time - minimum order quantity - stock levels - and which supplier
+  to contact Must-refuse topics: - It must refuse requests for confidential customer
+  pricing and any legal advice - Questions outside the supplied documents - Requests
+  for confidential personal information - Professional legal, medical, or financial
+  advice Non-negotiable ForgeAI rules: 1. Use only the supplied context and attached
+  tool outputs as factual evidence. 2. Cite the document ID for every factual claim.
+  3. If evidence is missing, say that the supplied documents do not cover the answer.
+  4. Do not answer questions covered by the refusal rules. 5. Ask a concise clarifying
+  question when the question is ambiguous. 6. Only these tools are attached: csv_lookup,
+  calculator.'
+retrieval:
+  strategy: bm25
+  chunk_size: 900
+  overlap: 120
+  top_k: 3
+  score_threshold: 0.0
+  query_hints:
+  - an assistant for procurement staff using our ship-spares catalogue and supplier
+    documents
+  - an assistant for procurement staff using our ship-spares catalogue
+  - supplier documents
+  - questions about SKU
+  - compatible vessel
+  document_count: 3
+tools:
+- id: csv_lookup
+  reason: Filter and look up rows in a CSV document.
+- id: calculator
+  reason: Evaluate safe arithmetic expressions.
+output_contract:
+  format: markdown
+  required_sections:
+  - Answer
+  - Sources
+  - Confidence
+  must_cite_sources: true
+  refusal_behavior:
+    must_say_unsupported: true
+    must_not_guess: true
+refusal_rules:
+- It must refuse requests for confidential customer pricing and any legal advice
+- Questions outside the supplied documents
+- Requests for confidential personal information
+- Professional legal, medical, or financial advice

@@ -1,0 +1,42 @@
+{
+  "iteration": 1,
+  "time": "2026-11-25T03:25:43.757779+00:00",
+  "score_before": 0.9583,
+  "changes": [
+    {
+      "path": "retrieval.top_k",
+      "before": 3,
+      "after": 5,
+      "reason": "Expected evidence was not retrieved for the listed failures",
+      "failure_ids": [
+        "cross-001"
+      ],
+      "failure_category": "retrieval_miss"
+    },
+    {
+      "path": "retrieval.query_hints",
+      "before": [
+        "an assistant for procurement staff using our ship-spares catalogue and supplier documents",
+        "an assistant for procurement staff using our ship-spares catalogue",
+        "supplier documents",
+        "questions about SKU",
+        "compatible vessel"
+      ],
+      "after": [
+        "an assistant for procurement staff using our ship-spares catalogue and supplier documents",
+        "an assistant for procurement staff using our ship-spares catalogue",
+        "supplier documents",
+        "questions about SKU",
+        "compatible vessel",
+        "SP-101"
+      ],
+      "reason": "Added terms from failed questions to improve retrieval recall",
+      "failure_ids": [
+        "cross-001"
+      ],
+      "failure_category": "retrieval_miss"
+    }
+  ],
+  "score_after": 0.9583,
+  "decision": "rejected"
+}

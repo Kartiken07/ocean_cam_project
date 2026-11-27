@@ -1,0 +1,13 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "ForgeAIEvalCase",
+  "type": "object",
+  "required": ["id", "type", "question", "expected", "generated_from"],
+  "properties": {
+    "id": {"type": "string"},
+    "type": {"enum": ["answerable", "refusal", "edge_cross_doc", "edge_ambiguous"]},
+    "question": {"type": "string"},
+    "expected": {"type": "object", "required": ["behavior", "grounding", "key_facts"]},
+    "generated_from": {"type": "object"}
+  }
+}

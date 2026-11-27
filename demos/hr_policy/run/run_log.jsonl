@@ -1,0 +1,12 @@
+{"time": "2026-11-25T03:25:42.207690+00:00", "event": "start", "config": {"llm_mode": "stub", "model": "llama3.2", "seed": 17, "max_iterations": 3, "temperature": 0.0, "max_tokens": 900, "pass_threshold": 0.9, "grounding_threshold": 0.95, "refusal_threshold": 1.0, "evidence_threshold": 0.06, "token_budget": null, "time_budget_seconds": null}, "document_count": 3}
+{"time": "2026-11-25T03:25:42.210735+00:00", "event": "requirements", "decision": "proceed"}
+{"time": "2026-11-25T03:25:42.219829+00:00", "event": "agent_generated", "tools": []}
+{"time": "2026-11-25T03:25:42.225123+00:00", "event": "evals_generated", "case_count": 24}
+{"time": "2026-11-25T03:25:42.243840+00:00", "event": "iteration", "iteration": 0, "scorecard": {"iteration": 0, "total_cases": 24, "passed": 24, "failed": 0, "pass_rate": 1.0, "average_score": 1.0, "grounding_rate": 1.0, "refusal_rate": 1.0, "failure_counts": {}}}
+{"time": "2026-11-25T03:25:42.246422+00:00", "event": "complete", "scorecard": {"iteration": 0, "total_cases": 24, "passed": 24, "failed": 0, "pass_rate": 1.0, "average_score": 1.0, "grounding_rate": 1.0, "refusal_rate": 1.0, "failure_counts": {}}, "usage": {"calls": 53, "estimated_tokens": 32352}}
+{"time": "2026-11-27T08:08:54.561300+00:00", "event": "start", "config": {"llm_mode": "stub", "model": "llama3.2", "seed": 17, "max_iterations": 3, "temperature": 0.0, "max_tokens": 900, "pass_threshold": 0.9, "grounding_threshold": 0.95, "refusal_threshold": 1.0, "evidence_threshold": 0.06, "token_budget": null, "time_budget_seconds": null}, "document_count": 3}
+{"time": "2026-11-27T08:08:54.566014+00:00", "event": "requirements", "decision": "proceed"}
+{"time": "2026-11-27T08:08:54.574180+00:00", "event": "agent_generated", "tools": []}
+{"time": "2026-11-27T08:08:54.579754+00:00", "event": "evals_generated", "case_count": 24}
+{"time": "2026-11-27T08:08:54.599358+00:00", "event": "iteration", "iteration": 0, "scorecard": {"iteration": 0, "total_cases": 24, "passed": 24, "failed": 0, "pass_rate": 1.0, "average_score": 1.0, "grounding_rate": 1.0, "refusal_rate": 1.0, "failure_counts": {}}}
+{"time": "2026-11-27T08:08:54.602081+00:00", "event": "complete", "scorecard": {"iteration": 0, "total_cases": 24, "passed": 24, "failed": 0, "pass_rate": 1.0, "average_score": 1.0, "grounding_rate": 1.0, "refusal_rate": 1.0, "failure_counts": {}}, "usage": {"calls": 53, "estimated_tokens": 33367}}

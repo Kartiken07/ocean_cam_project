@@ -1,0 +1,1 @@
+Build an assistant for procurement staff using our ship-spares catalogue and supplier documents. It should answer questions about SKU, compatible vessel, unit price, lead time, minimum order quantity, stock levels, and which supplier to contact. It should calculate total cost when asked. It must refuse requests for confidential customer pricing and any legal advice.

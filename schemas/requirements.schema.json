@@ -1,0 +1,17 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "ForgeAIRequirements",
+  "type": "object",
+  "required": ["brief", "scope", "audience", "tone", "must_answer_topics", "must_refuse_topics", "clarifications", "evidence_map", "groundability"],
+  "properties": {
+    "brief": {"type": "string"},
+    "scope": {"type": "object", "required": ["in_scope", "out_of_scope"]},
+    "audience": {"type": "string"},
+    "tone": {"type": "string"},
+    "must_answer_topics": {"type": "array"},
+    "must_refuse_topics": {"type": "array"},
+    "clarifications": {"type": "array"},
+    "evidence_map": {"type": "array"},
+    "groundability": {"type": "object", "required": ["supported", "partial", "unsupported", "decision"]}
+  }
+}

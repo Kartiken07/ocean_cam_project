@@ -1,0 +1,17 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "ForgeAIAgent",
+  "type": "object",
+  "required": ["version", "name", "brief", "model", "system_prompt", "retrieval", "tools", "output_contract", "refusal_rules"],
+  "properties": {
+    "version": {"type": "integer"},
+    "name": {"type": "string"},
+    "brief": {"type": "string"},
+    "model": {"type": "object"},
+    "system_prompt": {"type": "string"},
+    "retrieval": {"type": "object"},
+    "tools": {"type": "array"},
+    "output_contract": {"type": "object"},
+    "refusal_rules": {"type": "array"}
+  }
+}

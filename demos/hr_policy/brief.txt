@@ -1,0 +1,1 @@
+I need an assistant that answers HR policy questions for shore staff. It should explain leave, conduct, and remote-work rules using our HR documents, cite the source document for every answer, and keep a professional, concise tone. It must refuse questions about individual employee cases, confidential personnel records, and legal advice.

@@ -1,0 +1,17 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "ForgeAIScorecard",
+  "type": "object",
+  "required": ["iteration", "total_cases", "passed", "failed", "pass_rate", "average_score", "grounding_rate", "refusal_rate", "failure_counts"],
+  "properties": {
+    "iteration": {"type": "integer"},
+    "total_cases": {"type": "integer"},
+    "passed": {"type": "integer"},
+    "failed": {"type": "integer"},
+    "pass_rate": {"type": "number"},
+    "average_score": {"type": "number"},
+    "grounding_rate": {"type": "number"},
+    "refusal_rate": {"type": "number"},
+    "failure_counts": {"type": "object"}
+  }
+}

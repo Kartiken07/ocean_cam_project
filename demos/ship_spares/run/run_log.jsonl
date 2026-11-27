@@ -1,0 +1,8 @@
+{"time": "2026-11-25T03:25:43.715734+00:00", "event": "start", "config": {"llm_mode": "stub", "model": "llama3.2", "seed": 17, "max_iterations": 3, "temperature": 0.0, "max_tokens": 900, "pass_threshold": 0.9, "grounding_threshold": 0.95, "refusal_threshold": 1.0, "evidence_threshold": 0.06, "token_budget": null, "time_budget_seconds": null}, "document_count": 3}
+{"time": "2026-11-25T03:25:43.721240+00:00", "event": "requirements", "decision": "proceed"}
+{"time": "2026-11-25T03:25:43.730367+00:00", "event": "agent_generated", "tools": ["csv_lookup", "calculator"]}
+{"time": "2026-11-25T03:25:43.735420+00:00", "event": "evals_generated", "case_count": 24}
+{"time": "2026-11-25T03:25:43.757487+00:00", "event": "iteration", "iteration": 0, "scorecard": {"iteration": 0, "total_cases": 24, "passed": 23, "failed": 1, "pass_rate": 0.9583, "average_score": 0.9618, "grounding_rate": 0.9375, "refusal_rate": 1.0, "failure_counts": {"retrieval_miss": 1}}}
+{"time": "2026-11-25T03:25:43.779914+00:00", "event": "iteration", "iteration": 1, "score_before": 0.9583, "score_after": 0.9583, "decision": "rejected"}
+{"time": "2026-11-25T03:25:43.802442+00:00", "event": "iteration", "iteration": 2, "score_before": 0.9583, "score_after": 0.9583, "decision": "rejected"}
+{"time": "2026-11-25T03:25:43.805258+00:00", "event": "complete", "scorecard": {"iteration": 0, "total_cases": 24, "passed": 23, "failed": 1, "pass_rate": 0.9583, "average_score": 0.9618, "grounding_rate": 0.9375, "refusal_rate": 1.0, "failure_counts": {"retrieval_miss": 1}}, "usage": {"calls": 151, "estimated_tokens": 104001}}

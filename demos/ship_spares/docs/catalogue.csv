@@ -1,0 +1,9 @@
+sku,part_name,category,compatible_vessel,unit_price_usd,lead_time_days,minimum_order_qty,supplier,stock_units
+SP-101,Hydraulic seal kit,Hydraulics,Vessel A,120,14,5,Supplier A,82
+SP-102,Hydraulic pump cartridge,Hydraulics,Vessel B,340,21,2,Supplier B,18
+SP-203,Bilge valve assembly,Piping,Vessel A,95,10,10,Supplier A,140
+SP-204,Bilge hose 25mm,Piping,Vessel C,28,7,20,Supplier B,260
+SP-305,Navigation lamp 24V,Electrical,Vessel B,76,5,4,Supplier A,55
+SP-306,Deck floodlight LED,Electrical,Vessel C,145,12,3,Supplier B,34
+SP-401,Diesel filter element,Engine,Vessel A,42,9,12,Supplier A,310
+SP-402,Starter motor 24V,Engine,Vessel C,510,28,1,Supplier B,7

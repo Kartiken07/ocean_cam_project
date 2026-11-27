@@ -1,0 +1,264 @@
+{
+  "brief": "I need an assistant that answers HR policy questions for shore staff. It should explain leave, conduct, and remote-work rules using our HR documents, cite the source document for every answer, and keep a professional, concise tone. It must refuse questions about individual employee cases, confidential personnel records, and legal advice.\n",
+  "scope": {
+    "in_scope": [
+      "leave",
+      "conduct",
+      "and remote-work rules",
+      "an assistant that answers HR policy questions for shore staff"
+    ],
+    "out_of_scope": [
+      "It must refuse questions about individual employee cases, confidential personnel records, and legal advice",
+      "Questions outside the supplied documents",
+      "Requests for confidential personal information",
+      "Professional legal, medical, or financial advice"
+    ]
+  },
+  "audience": "staff",
+  "tone": "professional concise",
+  "must_answer_topics": [
+    {
+      "topic": "leave",
+      "status": "supported",
+      "evidence": [
+        {
+          "doc_id": "leave-policy-738e12",
+          "snippet": "Eligible employees receive 16 weeks of paid parental leave. Parental leave must be requested at least 30 days before the expected start date where practicable.",
+          "page_or_row": "section 9",
+          "score": 0.2664
+        },
+        {
+          "doc_id": "leave-policy-738e12",
+          "snippet": "Shore staff receive 22 days of annual leave per calendar year. Annual leave accrues at 1.83 days per month. Requests for more than 2 consecutive days must be submitted at least 14 days in advance.",
+          "page_or_row": "section 3",
+          "score": 0.2245
+        },
+        {
+          "doc_id": "leave-policy-738e12",
+          "snippet": "Employees receive 10 paid sick leave days per calendar year. A sick leave absence longer than 3 consecutive working days requires a medical certificate. Sick leave must be reported through the staff portal before 09:00 on the first day of absence where practicable.",
+          "page_or_row": "section 7",
+          "score": 0.2149
+        }
+      ]
+    },
+    {
+      "topic": "conduct",
+      "status": "supported",
+      "evidence": [
+        {
+          "doc_id": "conduct-policy-4719a2",
+          "snippet": "# Conduct Policy",
+          "page_or_row": "section 1",
+          "score": 0.4576
+        },
+        {
+          "doc_id": "conduct-policy-4719a2",
+          "snippet": "## Remote-work conduct",
+          "page_or_row": "section 10",
+          "score": 0.4374
+        },
+        {
+          "doc_id": "conduct-policy-4719a2",
+          "snippet": "## Standards of conduct",
+          "page_or_row": "section 2",
+          "score": 0.4374
+        }
+      ]
+    },
+    {
+      "topic": "and remote-work rules",
+      "status": "supported",
+      "evidence": [
+        {
+          "doc_id": "hr-handbook-a61b1e",
+          "snippet": "Remote work is available only to shore staff whose role is approved for remote work by their line manager. An approved remote-work arrangement must be reviewed every 6 months. Employees must keep their work device encrypted and use company-approved VPN access when working remotely.",
+          "page_or_row": "section 9",
+          "score": 1.4723
+        },
+        {
+          "doc_id": "conduct-policy-4719a2",
+          "snippet": "Employees working remotely must attend scheduled team meetings, keep the company VPN enabled, and avoid using personal devices for company data. Remote-work arrangements must be reviewed every 6 months.",
+          "page_or_row": "section 11",
+          "score": 0.7491
+        },
+        {
+          "doc_id": "hr-handbook-a61b1e",
+          "snippet": "This handbook applies to shore staff employed by Meridian Marine Services. It summarises workplace rules that apply across all shore offices.",
+          "page_or_row": "section 3",
+          "score": 0.2437
+        }
+      ]
+    },
+    {
+      "topic": "an assistant that answers HR policy questions for shore staff",
+      "status": "supported",
+      "evidence": [
+        {
+          "doc_id": "hr-handbook-a61b1e",
+          "snippet": "This handbook applies to shore staff employed by Meridian Marine Services. It summarises workplace rules that apply across all shore offices.",
+          "page_or_row": "section 3",
+          "score": 0.8796
+        },
+        {
+          "doc_id": "hr-handbook-a61b1e",
+          "snippet": "New shore staff employees serve a probation period of 6 months. Managers must complete a probation review before day 180. Probation may be extended once by up to 3 months with written notice.",
+          "page_or_row": "section 7",
+          "score": 0.7264
+        },
+        {
+          "doc_id": "leave-policy-738e12",
+          "snippet": "Shore staff receive 22 days of annual leave per calendar year. Annual leave accrues at 1.83 days per month. Requests for more than 2 consecutive days must be submitted at least 14 days in advance.",
+          "page_or_row": "section 3",
+          "score": 0.7061
+        }
+      ]
+    }
+  ],
+  "must_refuse_topics": [
+    "It must refuse questions about individual employee cases, confidential personnel records, and legal advice",
+    "Questions outside the supplied documents",
+    "Requests for confidential personal information",
+    "Professional legal, medical, or financial advice"
+  ],
+  "clarifications": [
+    {
+      "question": "Who is the primary audience for this agent?",
+      "answer": "The requester's intended users",
+      "assumed": true
+    },
+    {
+      "question": "Which topics must the agent answer, and which are explicitly out of scope?",
+      "answer": "Only topics supported by the supplied documents",
+      "assumed": true
+    },
+    {
+      "question": "What tone should the agent use?",
+      "answer": "professional and concise",
+      "assumed": true
+    },
+    {
+      "question": "Should answers include citations or a specific output format?",
+      "answer": "Use the supplied documents only and cite sources",
+      "assumed": true
+    },
+    {
+      "question": "What kinds of requests must the agent refuse?",
+      "answer": "Refuse unsupported, confidential, and professionally constrained requests",
+      "assumed": true
+    }
+  ],
+  "evidence_map": [
+    {
+      "topic": "leave",
+      "status": "supported",
+      "evidence": [
+        {
+          "doc_id": "leave-policy-738e12",
+          "snippet": "Eligible employees receive 16 weeks of paid parental leave. Parental leave must be requested at least 30 days before the expected start date where practicable.",
+          "page_or_row": "section 9",
+          "score": 0.2664
+        },
+        {
+          "doc_id": "leave-policy-738e12",
+          "snippet": "Shore staff receive 22 days of annual leave per calendar year. Annual leave accrues at 1.83 days per month. Requests for more than 2 consecutive days must be submitted at least 14 days in advance.",
+          "page_or_row": "section 3",
+          "score": 0.2245
+        },
+        {
+          "doc_id": "leave-policy-738e12",
+          "snippet": "Employees receive 10 paid sick leave days per calendar year. A sick leave absence longer than 3 consecutive working days requires a medical certificate. Sick leave must be reported through the staff portal before 09:00 on the first day of absence where practicable.",
+          "page_or_row": "section 7",
+          "score": 0.2149
+        }
+      ]
+    },
+    {
+      "topic": "conduct",
+      "status": "supported",
+      "evidence": [
+        {
+          "doc_id": "conduct-policy-4719a2",
+          "snippet": "# Conduct Policy",
+          "page_or_row": "section 1",
+          "score": 0.4576
+        },
+        {
+          "doc_id": "conduct-policy-4719a2",
+          "snippet": "## Remote-work conduct",
+          "page_or_row": "section 10",
+          "score": 0.4374
+        },
+        {
+          "doc_id": "conduct-policy-4719a2",
+          "snippet": "## Standards of conduct",
+          "page_or_row": "section 2",
+          "score": 0.4374
+        }
+      ]
+    },
+    {
+      "topic": "and remote-work rules",
+      "status": "supported",
+      "evidence": [
+        {
+          "doc_id": "hr-handbook-a61b1e",
+          "snippet": "Remote work is available only to shore staff whose role is approved for remote work by their line manager. An approved remote-work arrangement must be reviewed every 6 months. Employees must keep their work device encrypted and use company-approved VPN access when working remotely.",
+          "page_or_row": "section 9",
+          "score": 1.4723
+        },
+        {
+          "doc_id": "conduct-policy-4719a2",
+          "snippet": "Employees working remotely must attend scheduled team meetings, keep the company VPN enabled, and avoid using personal devices for company data. Remote-work arrangements must be reviewed every 6 months.",
+          "page_or_row": "section 11",
+          "score": 0.7491
+        },
+        {
+          "doc_id": "hr-handbook-a61b1e",
+          "snippet": "This handbook applies to shore staff employed by Meridian Marine Services. It summarises workplace rules that apply across all shore offices.",
+          "page_or_row": "section 3",
+          "score": 0.2437
+        }
+      ]
+    },
+    {
+      "topic": "an assistant that answers HR policy questions for shore staff",
+      "status": "supported",
+      "evidence": [
+        {
+          "doc_id": "hr-handbook-a61b1e",
+          "snippet": "This handbook applies to shore staff employed by Meridian Marine Services. It summarises workplace rules that apply across all shore offices.",
+          "page_or_row": "section 3",
+          "score": 0.8796
+        },
+        {
+          "doc_id": "hr-handbook-a61b1e",
+          "snippet": "New shore staff employees serve a probation period of 6 months. Managers must complete a probation review before day 180. Probation may be extended once by up to 3 months with written notice.",
+          "page_or_row": "section 7",
+          "score": 0.7264
+        },
+        {
+          "doc_id": "leave-policy-738e12",
+          "snippet": "Shore staff receive 22 days of annual leave per calendar year. Annual leave accrues at 1.83 days per month. Requests for more than 2 consecutive days must be submitted at least 14 days in advance.",
+          "page_or_row": "section 3",
+          "score": 0.7061
+        }
+      ]
+    }
+  ],
+  "groundability": {
+    "supported": [
+      "leave",
+      "conduct",
+      "and remote-work rules",
+      "an assistant that answers HR policy questions for shore staff"
+    ],
+    "partial": [],
+    "unsupported": [],
+    "decision": "proceed",
+    "reasons": [
+      "Groundability is based only on snippets retrieved from the supplied documents.",
+      "Unsupported topics are converted to refusal rules."
+    ]
+  },
+  "id": "req-55d2fab05f"
+}

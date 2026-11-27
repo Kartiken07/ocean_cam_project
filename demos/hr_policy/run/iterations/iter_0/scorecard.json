@@ -1,0 +1,11 @@
+{
+  "iteration": 0,
+  "total_cases": 24,
+  "passed": 24,
+  "failed": 0,
+  "pass_rate": 1.0,
+  "average_score": 1.0,
+  "grounding_rate": 1.0,
+  "refusal_rate": 1.0,
+  "failure_counts": {}
+}
